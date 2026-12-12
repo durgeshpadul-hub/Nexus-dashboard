@@ -26,7 +26,7 @@ Coming soon.
 
 ## 🌐 Live Demo
 
- https://durgeshpadul-hub.github.io/Nexus-dashboard/
+ [🚀 View NEXUS Live](https://durgeshpadul-hub.github.io/Nexus-dashboard/)
 
 ## 👨‍💻 Developer
 
